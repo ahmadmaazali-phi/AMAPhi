@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PolyHistors Institute — Science, Culture and Human Enquiry</title>
 <meta name="description" content="PolyHistors maps humanity's attempt to understand reality across science, history, philosophy, religion, astronomy and literature — connected rather than isolated.">
-<meta name="theme-color" content="#10142b">
+<meta name="theme-color" content="#07090e">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PolyHistors Institute">
 <meta property="og:title" content="PolyHistors Institute — An Atlas of Human Curiosity">
@@ -19,13 +19,34 @@
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <div class="read-progress" id="read-progress"></div>
-<header class="v-nav"><div class="v-nav-inner"><a class="v-brand route-link" href="#home" data-route="home"><span class="v-monogram">Φ</span><span>PolyHistors<small>INSTITUTE</small></span></a><button class="v-menu" id="menu-toggle" aria-expanded="false" aria-controls="v-nav-links">Menu</button><nav id="v-nav-links" aria-label="Primary navigation"><a href="#journal" data-route="journal" class="v-link route-link">Journal</a><a class="route-link" href="#atlas" data-route="atlas">Atlas</a><a class="route-link" href="#timeline" data-route="timeline">Timeline</a><a class="route-link" href="#labs" data-route="labs">Labs</a><a class="route-link" href="#learn" data-route="learn">Academy</a><a class="route-link" href="#institute" data-route="institute">Institute</a></nav><div class="v-nav-tools"><button id="search-trigger" type="button" aria-label="Search the atlas">Search <span aria-hidden="true">⌕</span></button><a href="#saved" data-route="saved" class="route-link">My Atlas</a><button type="button" id="phi-launcher" aria-expanded="false" aria-controls="phi-assistant">Ask Φ</button></div></div></header><main class="site-main" id="main" tabindex="-1">
-<section class="site-page active" data-page="home" aria-hidden="false"><section class="edition-bar v-wrap"><span><b>PHI / JOURNAL</b> · The knowledge atlas</span><time datetime="2026-12-22">22 December 2026</time></section>
+<canvas id="phi-starlight" aria-hidden="true"></canvas>
+<header class="v-nav"><div class="v-nav-inner"><a class="v-brand route-link" href="#home" data-route="home"><span class="v-monogram">Φ</span><span>PolyHistors<small>INSTITUTE</small></span></a><button class="v-menu" id="menu-toggle" aria-expanded="false" aria-controls="v-nav-links">Menu</button><nav id="v-nav-links" aria-label="Primary navigation"><a href="#journal" data-route="journal" class="v-link route-link">Journal</a><a class="route-link" href="#atlas" data-route="atlas">Atlas</a><a class="route-link" href="#timeline" data-route="timeline">Timeline</a><a class="route-link" href="#labs" data-route="labs">Labs</a><a class="route-link" href="#learn" data-route="learn">Academy</a><a class="route-link" href="#institute" data-route="institute">Institute</a></nav><div class="v-nav-tools"><button id="search-trigger" type="button" aria-label="Search the atlas">Search <span aria-hidden="true">⌕</span></button><a href="#saved" data-route="saved" class="route-link">My Atlas</a><button type="button" id="starlight-toggle" aria-pressed="false" aria-label="Pause starlight effects" title="Pause starlight effects">Motion <span aria-hidden="true">Ⅱ</span></button><button type="button" id="phi-launcher" aria-expanded="false" aria-controls="phi-assistant">Ask Φ</button></div></div></header><main class="site-main" id="main" tabindex="-1">
+<section class="site-page active" data-page="home" aria-hidden="false">
+<section class="observatory-arrival" id="observatory-arrival" aria-labelledby="arrival-title">
+ <canvas class="observatory-sky" id="observatory-sky" aria-hidden="true"></canvas>
+ <div class="observatory-veil" aria-hidden="true"></div>
+ <div class="observatory-copy">
+  <div class="observatory-seal" aria-hidden="true"><span>Φ</span></div>
+  <p class="observatory-name">POLYHISTORS INSTITUTE</p>
+  <h1 id="arrival-title">Everything worth knowing<br><em>was once a question.</em></h1>
+  <p class="observatory-lede">Science and scripture. History and poetry. The human mind and the night sky.</p>
+  <nav class="observatory-fields" aria-label="Begin with a field">
+   <a class="route-link" data-route="astronomy" href="#astronomy">Astronomy</a>
+   <a class="route-link" data-route="stem" href="#stem">Science</a>
+   <a class="route-link" data-route="philosophy" href="#philosophy">Philosophy</a>
+   <a class="route-link" data-route="religion" href="#religion">Religion</a>
+   <a class="route-link" data-route="world" href="#world">History</a>
+   <a class="route-link" data-route="poetry" href="#poetry">Literature</a>
+  </nav>
+  <a class="observatory-enter route-link" data-route="home/home-explore" href="#home/home-explore">Step inside <span aria-hidden="true">↓</span></a>
+ </div>
+</section>
+<section class="home-section-marker v-wrap" id="home-explore"><h2>Begin with a question</h2><a href="#atlas" data-route="atlas" class="text-action route-link">Explore the entire Atlas ↗</a></section>
 <section class="editorial-grid v-wrap">
- <article class="lead-story"><a class="lead-image route-link" data-route="astronomy" href="fields/astronomy.html"><img src="assets/galaxy-960.webp" alt="Webb infrared observation of the spiral galaxy NGC 628" fetchpriority="high" srcset="assets/galaxy-480.webp 480w, assets/galaxy-960.webp 960w, assets/galaxy-1440.webp 1440w" sizes="(max-width: 650px) 92vw, (max-width: 1000px) 46vw, 600px" width="960" height="720" decoding="async"></a><p class="image-credit">NGC 628, infrared · <a href="https://esawebb.org/images/weic2403c/" target="_blank" rel="noopener">NASA / ESA / CSA / STScI / PHANGS</a></p><p class="field-label">SCIENCE / COSMOS</p><h1>What can the universe tell us?</h1><p class="lead-deck">From the light of distant stars to gravitational waves: how we know what we know about the cosmos.</p><a class="text-action route-link" data-route="astronomy" href="fields/astronomy.html">Explore astronomy <span>↗</span></a></article>
+ <article class="lead-story"><a class="lead-image route-link" data-route="astronomy" href="fields/astronomy.html"><img src="assets/galaxy-960.webp" alt="Webb infrared observation of the spiral galaxy NGC 628" fetchpriority="high" srcset="assets/galaxy-480.webp 480w, assets/galaxy-960.webp 960w, assets/galaxy-1440.webp 1440w" sizes="(max-width: 650px) 92vw, (max-width: 1000px) 46vw, 600px" width="960" height="720" decoding="async"></a><p class="image-credit">NGC 628, infrared · <a href="https://esawebb.org/images/weic2403c/" target="_blank" rel="noopener">NASA / ESA / CSA / STScI / PHANGS</a></p><p class="field-label">SCIENCE / COSMOS</p><h2>What can the universe tell us?</h2><p class="lead-deck">From the light of distant stars to gravitational waves: how we know what we know about the cosmos.</p><a class="text-action route-link" data-route="astronomy" href="fields/astronomy.html">Explore astronomy <span>↗</span></a></article>
  <aside class="editorial-desk"><div class="desk-intro"><span class="field-label">POLYHISTORS INSTITUTE</span><h2>Learn across disciplines.</h2><p>Explore science, history, literature, ideas and faith through evidence, questions and experiments.</p><a href="#atlas" data-route="atlas" class="v-btn v-primary route-link">Explore all 12 fields</a></div>
- <section class="daily-question" aria-labelledby="question-h"><p class="field-label">QUESTION OF THE EDITION</p><h2 id="question-h">Does a heavier pendulum swing faster?</h2><p>Make a prediction, then test it.</p><div class="question-choices" role="group" aria-label="Prediction"><button data-prediction="yes">Yes</button><button data-prediction="no">No</button></div><p class="prediction-result" role="status" aria-live="polite" hidden></p><a href="#labs" data-route="labs" class="text-action route-link">Open the pendulum lab ↗</a></section>
- <section class="desk-updates"><h2>In this edition</h2><ul><li><a class="route-link" data-route="journal" href="#journal">How scientists distinguish evidence from inference</a></li><li><a class="route-link" data-route="timeline" href="#timeline">Trace the chronology of knowledge</a></li><li><a class="route-link" data-route="learn" href="#learn">Science and mathematics tuition</a></li></ul></section>
+ <section class="daily-question" aria-labelledby="question-h"><p class="field-label">QUESTION TO EXPLORE</p><h2 id="question-h">Does a heavier pendulum swing faster?</h2><p>Make a prediction, then test it.</p><div class="question-choices" role="group" aria-label="Prediction"><button data-prediction="yes">Yes</button><button data-prediction="no">No</button></div><p class="prediction-result" role="status" aria-live="polite" hidden></p><a href="#labs" data-route="labs" class="text-action route-link">Open the pendulum lab ↗</a></section>
+ <section class="desk-updates"><h2>Follow your curiosity</h2><ul><li><a class="route-link" data-route="journal" href="#journal">How scientists distinguish evidence from inference</a></li><li><a class="route-link" data-route="timeline" href="#timeline">Trace the chronology of knowledge</a></li><li><a class="route-link" data-route="learn" href="#learn">Science and mathematics tuition</a></li></ul></section>
  </aside>
 </section>
 <section class="v-wrap journal-strip"><div class="journal-heading"><h2>Explore the Atlas</h2><a class="text-action route-link" data-route="atlas" href="#atlas">All fields ↗</a></div>
@@ -8948,4 +8969,4 @@ if (leftIR == LOW &amp;&amp; rightIR == LOW) { // Both on black
 
 <script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],displayMath:[['$$','$$'],['\\[','\\]']] },svg:{fontCache:'global'}};</script>
 <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
-<script src="data.js"></script><script src="app.js"></script><script src="timeline.js"></script><script src="timeline-range.js"></script><script src="ask.js"></script><script src="interactions.js"></script></body></html>
+<script src="data.js"></script><script src="app.js"></script><script src="timeline.js"></script><script src="timeline-range.js"></script><script src="ask.js"></script><script src="interactions.js"></script><script src="observatory.js"></script></body></html>
