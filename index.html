@@ -15,7 +15,168 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Source+Serif+4:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "PolyHistors Institute", "description": "An interdisciplinary educational publication and learning platform mapping humanity's attempt to understand reality.", "founder": {"@type": "Person", "name": "Ahmad Maaz Ali"}, "sameAs": ["https://www.instagram.com/polyhistorsinstitute/", "https://www.youtube.com/@PolyHistorsInstitute"]}</script>
-<link rel="stylesheet" href="legacy.css"><meta property="og:image" content="https://ahmadmaazali-phi.github.io/AMAPhi/assets/galaxy-960.webp"><meta property="og:image:alt" content="Webb infrared observation of NGC 628"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://ahmadmaazali-phi.github.io/AMAPhi/assets/galaxy-960.webp"><link href="atlas.css" rel="stylesheet"><link rel="stylesheet" href="editorial.css"><link rel="canonical" href="https://ahmadmaazali-phi.github.io/AMAPhi/"></head>
+<link rel="stylesheet" href="legacy.css"><meta property="og:image" content="https://ahmadmaazali-phi.github.io/AMAPhi/assets/galaxy-960.webp"><meta property="og:image:alt" content="Webb infrared observation of NGC 628"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://ahmadmaazali-phi.github.io/AMAPhi/assets/galaxy-960.webp"><link href="atlas.css" rel="stylesheet"><style id="phi-observatory-theme">
+/* Phi observatory system — carbon black, ivory, restrained champagne and cool starlight. */
+:root{--v-bg:#080a0f;--v-paper:#141820;--v-ink:#ece8df;--v-muted:#b1b7c0;--v-gold:#c9aa76;--v-line:#343b47;--v-navy:#d8bd86;--v-serif:Georgia,'Times New Roman',serif;--v-sans:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;--field-color:#d8bd86;scroll-padding-top:82px}
+html,body{background:#080a0f!important;color:#ece8df!important}
+body .v-nav{background:#080a0f!important;backdrop-filter:none;border-bottom:2px solid #ece8df;box-shadow:none}
+.v-nav-inner{min-height:68px!important;gap:18px;max-width:1450px}.v-brand{font-family:var(--v-sans);font-weight:800;letter-spacing:-1px;text-transform:uppercase;font-size:19px}.v-brand small{letter-spacing:.13em;font-weight:600;font-size:10px}.v-monogram{border:0;border-radius:0;background:#d8bd86;color:white!important;width:43px;height:43px;font-weight:400;font-size:34px}.v-nav-tools button#phi-launcher{background:#d8bd86!important;border-radius:0!important}
+#v-nav-links a[aria-current=page]{border-color:#d8bd86;color:#d8bd86}.v-nav-tools #search-trigger{border-color:#ece8df}
+.v-wrap{max-width:1320px}.v-kicker,.field-label{font:700 11px/1.45 var(--v-sans)!important;letter-spacing:.12em!important;text-transform:uppercase!important;color:#c9aa76!important;display:block;margin:0 0 10px!important}
+.v-page-head h1,.v-article-head h1{font-family:var(--v-sans)!important;font-weight:760!important;line-height:1.03!important;letter-spacing:-.05em!important}
+.v-page-head h1{font-size:clamp(40px,5.8vw,74px)!important}.v-article-head h1{font-size:clamp(34px,4.8vw,58px)!important}
+.v-section-head h2,.v-section h2,.split-feature h2{font-family:var(--v-sans)!important;font-weight:700!important;letter-spacing:-.04em!important}
+.v-btn,.save-button,.copy-link{border-radius:0!important;border-color:#4a5261;color:#ece8df!important}.v-primary{background:#d8bd86!important;color:#13100a!important;border-color:#d8bd86!important}.v-link,.text-action{color:#d8bd86!important;font-weight:650;text-decoration:none!important}.text-action:hover,.v-link:hover{text-decoration:underline!important}.text-action{display:inline-flex;gap:12px;min-height:38px;align-items:center;font-size:15px}
+.edition-bar{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ece8df;padding-block:17px;gap:12px;font-size:12px;color:#b1b7c0}.edition-bar b{color:#ece8df;letter-spacing:.08em}.edition-bar time{font-variant-numeric:tabular-nums;white-space:nowrap}
+.editorial-grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(280px,.77fr);gap:36px;padding-top:30px;padding-bottom:36px}.lead-story{margin:0!important;padding:0!important;min-width:0}.lead-image{display:block;overflow:hidden;background:#ece8df;aspect-ratio:1.95}.lead-image img{width:100%;height:100%;display:block;object-fit:cover}.image-credit{font-size:11px!important;line-height:1.4!important;margin:7px 0 20px!important;color:#b1b7c0!important}.image-credit a{color:#d8bd86!important}
+.lead-story h2{font:760 clamp(36px,5.4vw,78px)/.98 var(--v-sans)!important;letter-spacing:-.062em!important;color:#ece8df!important;margin:8px 0 16px!important;max-width:12ch}.lead-deck{font:400 clamp(17px,1.8vw,21px)/1.5 var(--v-serif)!important;color:#c9cbd2!important;margin:0 0 12px!important;max-width:54ch}
+.editorial-desk{display:flex;flex-direction:column;border-left:1px solid #ece8df;padding-left:25px;min-width:0}.editorial-desk section,.desk-intro{padding-bottom:23px;margin-bottom:23px;border-bottom:1px solid #343b47}.editorial-desk h2{font:700 clamp(21px,2.5vw,32px)/1.12 var(--v-sans)!important;letter-spacing:-.04em!important;margin:0 0 12px!important;color:#ece8df!important}.editorial-desk p,.editorial-desk li{font:400 15px/1.55 var(--v-sans)!important;color:#b1b7c0!important;margin:0 0 12px}.editorial-desk .daily-question{background:#141922;padding:18px;margin:0 0 20px;border-left:4px solid #c9aa76}.daily-question .field-label{color:#c9aa76!important}.question-choices{display:flex;gap:10px;margin:12px 0}.question-choices button{flex:1;border:1px solid #4a5261;background:#141820;color:#ece8df;padding:10px;min-height:44px;cursor:pointer}.question-choices button[aria-pressed=true]{background:#d8bd86;color:#13100a;border-color:#d8bd86}.daily-question .prediction-result{font-size:14px!important;color:#ece8df!important;border-top:1px solid #343b47;padding-top:10px}.desk-updates ul{padding-left:18px;margin:0}.desk-updates li a{color:#ece8df!important;text-decoration:underline;text-decoration-color:#343b47}.desk-updates:last-child{border:0;margin:0;padding-bottom:0}
+.journal-strip{padding-block:26px;border-top:1px solid #ece8df}.journal-heading{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:16px}.journal-heading h2,.home-labs h2,.founder-strip h2{font:720 clamp(27px,3.8vw,44px)/1.04 var(--v-sans)!important;letter-spacing:-.05em!important;color:#ece8df!important;margin:0 0 12px!important}.atlas-editorial{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px}.atlas-topic{display:grid;grid-template-columns:116px minmax(0,1fr);gap:16px;align-items:center;padding:16px 0;border-top:1px solid #343b47;text-decoration:none!important;color:#ece8df!important}.atlas-topic img{display:block;width:116px;height:95px;object-fit:cover}.atlas-topic h3{font:700 20px/1.15 var(--v-sans)!important;letter-spacing:-.02em!important;margin:5px 0!important;color:#ece8df!important}.atlas-topic p{font:400 14px/1.4 var(--v-sans)!important;color:#b1b7c0!important;margin:4px 0!important}.atlas-topic .field-label{font-size:10px!important;margin:0!important}.atlas-topic:hover h3{text-decoration:underline}
+.home-labs{margin-top:25px;padding-block:30px;border-top:2px solid #d8bd86;border-bottom:1px solid #ece8df;display:grid;grid-template-columns:1fr .7fr;gap:35px;align-items:center}.home-labs p,.founder-strip p{color:#b1b7c0!important;font-size:16px}.mini-lab{padding:20px;background:#121720;min-width:0;border:1px solid #ece8df}.mini-lab>strong{font-size:20px}.mini-lab label,.sim-controls label,.scale-display label{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:15px 0 5px;font:600 15px var(--v-sans);color:#ece8df}.mini-lab input,.sim-controls input,.scale-display input{width:100%;accent-color:#d8bd86;min-height:34px}.mini-lab output,.sim-controls output{font-variant-numeric:tabular-nums;color:#d8bd86;font-weight:800}.mini-lab p{font-size:20px!important;margin:8px 0!important}.mini-lab small{font-size:12px}.founder-strip{display:grid;grid-template-columns:150px 1fr;align-items:center;gap:25px;padding-block:32px}.founder-strip img{object-fit:cover;aspect-ratio:1/1;width:100%;border:1px solid #ece8df}
+body article.domain-card,body article.journey-card{box-shadow:none!important;border-radius:0!important;background:none!important;border:0!important;border-top:2px solid #ece8df!important}.domain-card:hover{transform:none}.domain-image{aspect-ratio:1.7;background:#191e27}.domain-body{padding:15px 0!important}.domain-body h3,.journey-card h3{font-family:var(--v-sans)!important;font-weight:730!important}.domain-card[data-category="History & belief"]{border-top-color:#c9aa76!important}.domain-card[data-category="Ideas & literature"]{border-top-color:#a5c5b4!important}.domain-card[data-category="Science & cosmos"]{border-top-color:#d8bd86!important}.atlas-grid{gap:28px}.domain-foot .save-button{min-height:44px}
+.phi-photo{border:0!important;border-radius:0!important;background:transparent!important}.phi-photo img{object-fit:contain!important;background:#151a22;max-height:390px}.phi-photo figcaption{padding:8px 0!important;font-size:12px!important}.phi-photo a,.editorial-evidence a{color:#d8bd86!important}
+[data-field="astronomy"],[data-field="stem"],[data-field="before-adam"]{--field-color:#d8bd86}
+[data-field="religion"],[data-field="messengers"],[data-field="world"],[data-field="stories"],[data-field="theology"]{--field-color:#c9aa76}
+[data-field="poetry"],[data-field="rekhta"],[data-field="punjabi"],[data-field="philosophy"]{--field-color:#a5c5b4}
+[data-field] .v-article-head{border-bottom:3px solid var(--field-color)!important}[data-field] .v-article-head .v-kicker{color:var(--field-color)!important}
+.editorial-meta{font:500 12px/1.5 var(--v-sans)!important;color:#b1b7c0!important;margin:16px 0 0!important}.editorial-evidence{border-top:3px solid var(--field-color);margin:40px 0!important;padding:24px 0!important;background:none!important}.editorial-evidence h2{color:#ece8df!important}.editorial-evidence p,.editorial-evidence li{font-size:15px!important;line-height:1.65!important}.journal-essay{border-top:2px solid #ece8df;padding:24px 0 30px;max-width:850px}.journal-essay h2{font:720 clamp(26px,4vw,42px)/1.1 var(--v-sans)!important;letter-spacing:-.04em!important;margin:0 0 10px!important}.journal-essay p{font:400 18px/1.7 var(--v-serif)!important;margin:13px 0;color:#c9cbd2}.journal-essay a{color:#d8bd86!important}
+.academy-portrait img{max-height:350px;object-fit:contain!important}.academy-note{border-top:2px solid #d8bd86;padding-block:24px}.academy-note h2{font:700 28px/1.1 var(--v-sans)!important;margin:0 0 15px}.academy-note li,.academy-note p{font-size:16px;color:#b1b7c0}.academy-note ol{padding-left:24px}
+.sim-workbench{border-top:2px solid #d8bd86;padding:22px 0 30px;margin:0 0 22px}.sim-title h2{font:740 clamp(26px,3.5vw,40px)/1.1 var(--v-sans)!important;letter-spacing:-.04em!important;margin:0 0 8px}.sim-title p{color:#b1b7c0;margin:0 0 18px}.sim-layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:22px}.sim-canvas{background:#fdfbf7;border:1px solid #343b47;min-width:0;padding:15px;text-align:center}.sim-canvas svg{display:block;width:100%;max-height:300px;margin:auto}.sim-controls{background:#141922;padding:20px;min-width:0}.sim-controls select{width:100%;padding:10px;color:#ece8df;background:#141820;border:1px solid #ece8df;min-height:44px}.sim-controls p,.scale-display p{font-size:14px;color:#b1b7c0}.sim-controls a{color:#d8bd86!important}.sim-result{display:flex;flex-direction:column;gap:3px;background:#1a202b;border-left:4px solid #d8bd86;padding:12px;text-align:left;margin:15px 0}.sim-result small{color:#b1b7c0;font-size:13px}.sim-result strong{color:#ece8df;font-size:30px;font-variant-numeric:tabular-nums;line-height:1.2}.sim-result span{font-size:13px;color:#b1b7c0}
+.scale-display{padding:20px;background:#141922;max-width:900px}.scale-display>strong{display:block;font:700 40px/1.2 var(--v-sans);margin-top:15px}.scale-track{position:relative;height:12px;background:#404957;margin:20px 0 10px;border:1px solid #ece8df}.scale-track span{display:block;position:absolute;width:3px;height:24px;top:-6px;background:#c9aa76;left:27%}.scale-ends{display:flex;justify-content:space-between;font-size:12px}
+body .v-lab,body .saved-card,body .v-principles article{border-radius:0!important;box-shadow:none!important}.v-footer{background:#0c0f16!important;border-top:2px solid #ece8df}.v-tabs button{border-radius:0}.v-tabs button[aria-pressed=true]{background:#d8bd86;border-color:#d8bd86;color:#13100a}.v-map-list button b{background:#d8bd86!important}
+body .site-page,body .site-page *{animation:none!important}body .site-page::before,body .site-page::after{display:none!important}
+#pendulum-arm{transition:none!important}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:3px solid #d8bd86!important;outline-offset:3px}
+@media(max-width:1020px){.v-nav-inner{flex-wrap:wrap;gap:12px}.v-nav-tools{gap:10px}#v-nav-links{gap:12px}.editorial-grid{gap:25px}.editorial-desk{padding-left:20px}}
+@media(max-width:760px){.editorial-grid{grid-template-columns:1fr;gap:20px;padding-top:20px;padding-bottom:24px}.editorial-desk{border-left:0;border-top:2px solid #ece8df;padding:20px 0 0}.lead-story h2{font-size:clamp(39px,10vw,58px)!important;max-width:15ch}.lead-image{aspect-ratio:1.5}.atlas-editorial,.home-labs,.sim-layout{grid-template-columns:1fr}.home-labs{gap:20px}.atlas-topic{grid-template-columns:100px 1fr;gap:14px}.atlas-topic img{width:100px;height:85px}.journal-heading h2{font-size:27px!important}.founder-strip{grid-template-columns:95px 1fr;gap:18px}.founder-strip h2{font-size:25px!important}.edition-bar{font-size:10px;gap:6px}.edition-bar span{max-width:65%}.v-nav-inner{padding:10px 14px!important;gap:10px!important;min-height:0!important}.v-brand{font-size:15px!important;letter-spacing:-.4px}.v-monogram{width:35px;height:35px;font-size:28px}.v-brand small{font-size:8px}.v-nav-tools{flex-basis:100%;justify-content:flex-end;flex-shrink:1;gap:15px;min-width:0}.v-menu{min-height:44px}.v-nav-tools>*{min-height:42px!important}.v-article-head{padding-top:24px!important}.editorial-essay{padding:18px}.sim-canvas{padding:12px}.sim-controls{padding:15px}.v-nav{position:relative!important;top:auto!important}body .v-nav{position:relative!important}.v-wrap{padding-inline:18px}.v-nav-tools button#phi-launcher{font-size:13px!important;padding:8px 12px!important}.edition-bar time{white-space:normal;text-align:right}}
+@media(max-width:360px){.v-brand{font-size:13px!important}.journal-heading{align-items:start}.atlas-topic{grid-template-columns:84px 1fr}.atlas-topic img{width:84px;height:75px}.v-nav-tools{gap:10px}.founder-strip{grid-template-columns:1fr}.founder-strip img{max-width:120px}.lead-story h2{font-size:36px!important}}
+/* Last visual refinements after browser inspection. */
+.lead-story h2{font-size:clamp(36px,4.3vw,64px)!important;max-width:23ch}
+.lead-image{aspect-ratio:2.1}
+.editorial-desk .desk-updates{margin-top:8px}
+.sim-workbench::before,.sim-workbench::after,.journal-essay::before,.journal-essay::after{display:none!important}
+body .site-page .sim-workbench{background:none!important;box-shadow:none!important}
+body .v-article-head .phi-photo img{background:transparent}
+body .article-paper{border-radius:0!important;box-shadow:none!important}
+body .article-paper .legacy-content>section{border-radius:0!important;box-shadow:none!important}
+body .toc-box>span,body .toc-box>p{color:#b1b7c0!important}
+@media(max-width:760px){.lead-image{aspect-ratio:1.5}.lead-story h2{font-size:clamp(36px,9.8vw,53px)!important;max-width:18ch}}
+@media(max-width:850px) and (min-width:761px){.editorial-grid{grid-template-columns:1fr}.editorial-desk{border-left:0;border-top:2px solid #ece8df;display:grid;grid-template-columns:1fr 1fr;gap:22px;padding:20px 0 0}.desk-updates{grid-column:1/-1}.lead-story h2{max-width:22ch}}
+@media(max-width:760px){body .v-article-head .phi-photo img{height:auto!important;aspect-ratio:auto!important;max-height:300px!important;object-fit:contain!important}.v-article-head{gap:14px!important}.v-article-head .read-time{flex-basis:100%}.v-article-head .save-button,.v-article-head .copy-link{min-height:44px!important}.v-article-head .editorial-meta{margin-top:10px!important}}
+.path-list{padding:14px 0 26px;border-top:1px solid #ece8df;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.path-list article{border-bottom:1px solid #343b47;padding:12px 0!important;background:none!important}
+.path-list h3{font:700 20px/1.2 var(--v-sans)!important;color:#ece8df!important;margin:0 0 10px!important}
+.path-list p{font-size:14px;color:#b1b7c0!important}
+@media(max-width:760px){.path-list{grid-template-columns:1fr;gap:8px}}
+
+/* Observatory identity. The landing is a page, never a blocking splash screen. */
+:root{color-scheme:dark;--v-bg:#080a0f;--v-paper:#11151d;--v-ink:#eeeae2;--v-muted:#b1b7c0;--v-gold:#d8bd86;--v-line:#303641;--v-navy:#141a24;--v-serif:'Source Serif 4',Georgia,'Times New Roman',serif;--field-color:#d8bd86}
+html,body{background:#080a0f!important;color:var(--v-ink)!important}
+body .v-nav{background:#080a0ff7!important;backdrop-filter:blur(14px);border-bottom:1px solid #272b34!important;box-shadow:none!important}
+body .v-brand{font:600 21px/1.06 var(--v-serif)!important;text-transform:none;letter-spacing:-.6px;color:var(--v-ink)!important}
+body .v-brand small{color:#aeb4bf;letter-spacing:.23em;font:600 9px/1.4 var(--v-sans)}
+body .v-monogram{background:transparent!important;border:1px solid #927a50!important;border-radius:50%!important;color:#e8d0a1!important;font:400 32px/1 Georgia,serif!important;width:43px;height:43px}
+body #v-nav-links a{color:#c6c9d0!important;font-weight:500!important;border-bottom:2px solid transparent}
+body #v-nav-links a:hover,body #v-nav-links a[aria-current=page]{color:#f2d9a4!important;border-bottom-color:#c5aa77!important}
+body .v-nav-tools a,body .v-nav-tools button,body .v-menu{color:#dddce0!important}
+body .v-nav-tools button#phi-launcher{color:#111218!important;background:#d8bd86!important;border:1px solid #d8bd86;border-radius:3px!important}
+body #starlight-toggle{font-size:12px;white-space:nowrap;padding:8px 0;min-height:42px}
+body #starlight-toggle[aria-pressed=true]{color:#a9adb7!important}
+body #starlight-toggle span{font-size:13px;margin-left:2px}
+body .v-nav-tools #search-trigger{border-color:#55515b}
+body .v-nav-tools{gap:14px}
+body .v-kicker,body .field-label{color:#cdb780!important;font-family:'IBM Plex Mono',monospace!important;font-weight:500!important;letter-spacing:.13em!important}
+body .v-page-head h1,body .v-article-head h1{font-family:var(--v-serif)!important;font-weight:500!important;letter-spacing:-.035em!important}
+body .v-section-head h2,body .v-section h2,body .split-feature h2,body .journal-heading h2,body .home-labs h2,body .founder-strip h2,body .lead-story h2{font-family:var(--v-serif)!important;font-weight:500!important;letter-spacing:-.027em!important}
+body .v-primary{color:#15120e!important;background:#d8bd86!important;border-color:#d8bd86!important;border-radius:3px!important}
+body .v-btn,body .save-button,body .copy-link{border-color:#68636a!important;border-radius:3px!important}
+body .v-primary{border-color:#d8bd86!important}
+body .v-btn:hover,body .save-button:hover,body .copy-link:hover{filter:none;border-color:#e3c990!important}
+body .save-button[aria-pressed=true]{background:#473d2a!important;border-color:#cdb780!important;color:#f4e4c2!important}
+body .text-action,body .v-link{color:#dbc38e!important}
+body .editorial-grid{border-top:0;padding-top:12px}
+body .editorial-desk{border-color:#343b47}
+body .editorial-desk .daily-question{background:#111821;border-left:2px solid #d8bd86;border-radius:3px}
+body .journal-strip,body .home-labs,body .founder-strip img{border-color:#343b47}
+body .home-labs{border-top:1px solid #574c38}
+body .mini-lab{background:#121720;border-color:#343b47;border-radius:5px}
+body .question-choices button{background:#171c25;color:#eeeae2;border-color:#4e5664}
+body .question-choices button[aria-pressed=true],body .v-tabs button[aria-pressed=true]{background:#d8bd86;color:#17130d;border-color:#d8bd86}
+body .v-footer{background:#0b0e14!important;border-top:1px solid #303641}
+body .path-list,body .journal-essay{border-color:#343b47}
+body .domain-card,body .journey-card{border-top-width:1px!important}
+body .learn-grid .learn-card{box-shadow:none!important;border-radius:5px!important}
+body .learn-grid .learn-card a,body .learn-grid .learn-card button{color:#e4ca92!important}
+body .v-notice,body .v-evidence,body #path-current{background:#141a24!important;border-color:#49473e}
+body .evidence-grid article,body .path-steps button{background:#151b25!important}
+body .evidence-tag{color:#d8bd86!important}
+body .v-search{background:#121720!important;color:#eeeae2;border-color:#474d57}
+body #site-search,body #search-scope,body #atlas-notes{background:#090e16!important;border-color:#434c5b!important;color:#eeeae2!important}
+body .search-hit{background:#191f29!important;color:#eeeae2!important}
+body .search-hit small{color:#d8bd86!important}
+body #phi-assistant[open]{background:#141922!important;border-color:#555765!important}
+body #phi-assistant .phi-message-phi,body #phi-assistant .phi-message-phi p,body #phi-assistant .phi-message-phi blockquote,body #phi-assistant .phi-source-result,body #phi-assistant .phi-source-result h3{color:#eeeae2!important;background:transparent!important}
+body #phi-assistant .phi-message-phi .phi-message-label{color:#d8bd86!important}
+body #phi-assistant .phi-source-link{color:#e5cf9f!important;background:#202735!important;border-color:#746347!important}
+body #phi-assistant .phi-assistant-head,body #phi-assistant .phi-source-note,body #phi-assistant .phi-assistant-form{background:#0e131b!important}
+body #phi-assistant .phi-message-user{background:#242c39}
+body .toc-box>span,body .toc-box>p,body .page-toc a{color:#bcc1cb!important}
+body .page-toc a:hover,body .page-toc a:focus-visible,body .page-toc a.is-current{color:#eed6a0!important;border-left-color:#d8bd86}
+body .v-map:not(.article-paper .v-map){--v-paper:#fcfaf5;--v-ink:#202322;--v-muted:#535b58;color:#202322;background:#f5f3eb}
+body .v-map:not(.article-paper .v-map) .v-map-credit{color:#566772!important}
+body .v-map-list button b{background:#30465d!important;color:white!important}
+body .v-map-detail{color:var(--v-ink)}
+body .v-map-detail p{color:var(--v-ink)}
+body .v-map-list button[aria-pressed=true]{color:#302719!important}
+body .v-map-list button[aria-pressed=true] small{color:#5a5041!important}
+/* Long reading and the existing technical diagrams keep a neutral paper surface.
+   Scope the light tokens to the reader, not the interface. */
+body .article-paper,body .learn-detail-shell,body .institute-detail-shell{--v-paper:#f4f0e8;--v-ink:#242726;--v-muted:#545b57;--v-gold:#86612f;--v-line:#c8c8bd;color-scheme:light;color:var(--v-ink)!important}
+body .article-paper{background:#f4f0e8!important;border-color:#737268!important}
+body .article-paper .editorial-evidence h2,body .article-paper .editorial-evidence h3{color:#242726!important}
+body .article-paper .editorial-evidence a,body .article-paper .phi-photo a{color:#785622!important}
+body .article-paper .phi-photo figcaption{color:#4b504d!important}
+body .article-paper .editorial-evidence{border-top-color:#8c7449}
+body .article-paper .v-map-credit{color:#566772!important}
+body .article-paper .legacy-content .v-map-list button{color:#242726!important;background:#fcfaf5!important}
+body .article-paper .legacy-content .v-map-list button[aria-pressed=true]{background:#eee2c6!important}
+body .article-paper .legacy-content .v-map-list small{color:#545b57!important}
+body .learn-detail-shell .legacy-content .book-wa{color:#102b1a!important;background:#40ce74!important;text-decoration:none}
+body .learn-detail-shell .legacy-content .book-form,body .learn-detail-shell .legacy-content .form-cta-btn{color:#fff!important}
+body .sim-canvas{background:#edf0ed;color:#141a24;color-scheme:light;border-color:#66717b}
+body .sim-canvas p,body .sim-canvas small{color:#414954!important}
+body .sim-controls select{color:#eeeae2;background:#10151e;border-color:#5e6876}
+body .sim-result{background:#1b2330}
+body .sim-workbench{border-top-color:#584b35}
+body .sim-controls,.scale-display{border:1px solid #313a48;border-radius:5px}
+body .scale-track{border:1px solid #657184}
+body .observatory-arrival{position:relative!important;display:grid!important;place-items:center;isolation:isolate;overflow:hidden!important;min-height:clamp(570px,calc(92svh - 80px),840px);padding:clamp(45px,8vh,100px) 20px 45px!important;margin:0!important;max-width:none!important;width:100%;background:#06070b!important;color:#f8f3e6!important;border-bottom:1px solid #302b23;opacity:1!important;visibility:visible!important}
+.observatory-sky,.observatory-veil{position:absolute!important;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1}
+.observatory-veil{background:radial-gradient(ellipse at 50% 52%,rgba(5,7,10,.76) 0%,rgba(5,7,10,.5) 35%,rgba(5,7,10,.08) 74%,transparent 100%),linear-gradient(180deg,transparent 75%,#080a0f)}
+.observatory-copy{position:relative;text-align:center;max-width:1120px;width:100%;margin:auto;padding:4px 0;z-index:1}
+.observatory-seal{display:grid;place-items:center;position:relative;margin:0 auto 27px;width:76px;height:76px;border:1px solid #bda57a90;border-radius:50%;box-shadow:0 0 0 6px #bda57a14,0 0 60px #d4b77b20;color:#f1d9a9;font:400 52px/1 Georgia,serif}
+.observatory-seal span{display:block;line-height:1}
+.observatory-name{font:500 11px/1.5 'IBM Plex Mono',monospace!important;letter-spacing:.28em;color:#d2bb91!important;margin:0 0 25px!important}
+body .observatory-copy h1{font:400 clamp(38px,6.5vw,88px)/1.08 var(--v-serif)!important;letter-spacing:-.052em!important;color:#f8f3e6!important;margin:0 auto 23px!important;max-width:1180px;text-align:center!important;text-transform:none!important;text-wrap:balance}
+body .observatory-copy h1 em{font-style:italic;color:#dfc18c!important;font-weight:400}
+body .observatory-copy .observatory-lede{font:400 clamp(16px,1.8vw,20px)/1.65 var(--v-sans)!important;color:#c5c9d4!important;max-width:45ch;margin:0 auto 27px!important}
+.observatory-fields{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:5px 19px;margin:0 auto 30px;max-width:750px}
+.observatory-fields a{color:#d1d4df!important;text-decoration:none!important;min-height:42px;display:inline-flex;align-items:center;font:500 13px/1.4 var(--v-sans)!important;border-bottom:1px solid #625b4d}
+.observatory-fields a:hover,.observatory-fields a:focus-visible{color:#f3d6a1!important;border-color:#f3d6a1}
+.observatory-enter{display:inline-flex;align-items:center;justify-content:center;min-height:50px;gap:22px;padding:12px 27px;color:#f4d7a4!important;border:1px solid #b69c6c;border-radius:3px;text-decoration:none!important;font:500 14px/1.4 'IBM Plex Mono',monospace;letter-spacing:.05em;background:#0e1118c9}
+.observatory-enter:hover{background:#d8bd86;color:#111218!important}
+.observatory-enter span{font-size:18px}
+.home-section-marker{display:flex;justify-content:space-between;align-items:baseline;gap:15px;padding-top:39px;padding-bottom:18px}
+body .home-section-marker h2{font:500 clamp(25px,3vw,37px)/1.15 var(--v-serif)!important;color:#eeeae2!important;letter-spacing:-.035em;margin:0}
+body .lead-story h2{font-size:clamp(32px,4.3vw,53px)!important;line-height:1.07!important}
+body #phi-starlight{position:fixed!important;inset:0;width:100%;height:100%;pointer-events:none!important;z-index:1200!important}
+@media(max-width:1180px){body .v-nav-inner{gap:12px}body .v-nav-tools{gap:10px}body .v-brand{font-size:18px!important}}
+@media(max-width:900px){body .v-nav-tools{margin-left:0}body .page-toc{background:#111720!important;border-bottom:1px solid #353b48!important}body .editorial-desk{border-top:1px solid #343b47!important}}
+@media(max-width:760px){body .observatory-arrival{min-height:0;padding:45px 17px 48px!important}.observatory-seal{width:58px;height:58px;font-size:40px;margin-bottom:20px}.observatory-name{font-size:10px!important;letter-spacing:.2em;margin-bottom:20px!important}body .observatory-copy h1{font-size:clamp(35px,9.2vw,57px)!important;line-height:1.12!important;letter-spacing:-.045em!important;margin-bottom:18px!important}.observatory-copy .observatory-lede{margin-bottom:19px!important}.observatory-fields{gap:0 13px;margin-bottom:24px}.observatory-fields a{font-size:12px!important;min-height:39px}.observatory-enter{min-height:47px;font-size:13px}.home-section-marker{padding-top:29px;align-items:center}.home-section-marker .text-action{font-size:12px;text-align:right;max-width:125px}body .v-brand{font-size:16px!important}body .v-monogram{width:34px;height:34px;font-size:26px!important}body .v-nav-tools{justify-content:flex-end;gap:12px;border-top:1px solid #282e39}body #starlight-toggle{font-size:11px}.home-section-marker h2{max-width:14ch}}
+@media(max-width:370px){body .v-nav-tools{gap:9px}body .v-nav-tools button,body .v-nav-tools a{font-size:11px!important}.observatory-fields{gap:0 10px}}
+@media(prefers-reduced-motion:reduce){body #phi-starlight{display:none}}
+
+</style><link rel="canonical" href="https://ahmadmaazali-phi.github.io/AMAPhi/"></head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <div class="read-progress" id="read-progress"></div>
@@ -8969,4 +9130,137 @@ if (leftIR == LOW &amp;&amp; rightIR == LOW) { // Both on black
 
 <script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],displayMath:[['$$','$$'],['\\[','\\]']] },svg:{fontCache:'global'}};</script>
 <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
-<script src="data.js"></script><script src="app.js"></script><script src="timeline.js"></script><script src="timeline-range.js"></script><script src="ask.js"></script><script src="interactions.js"></script><script src="observatory.js"></script></body></html>
+<script src="data.js"></script><script src="app.js"></script><script src="timeline.js"></script><script src="timeline-range.js"></script><script src="ask.js"></script><script src="interactions.js"></script><script id="phi-observatory-runtime">
+/* Phi Observatory: seeded starfield + sparse, bounded interactive starlight.
+   No moving planets, no continuous scroll animation, no audio. */
+(() => {
+  'use strict';
+  const sky = document.getElementById('observatory-sky');
+  const spark = document.getElementById('phi-starlight');
+  const arrival = document.getElementById('observatory-arrival');
+  const toggle = document.getElementById('starlight-toggle');
+  if (!sky || !spark || !arrival || !toggle) return;
+  const sctx = sky.getContext('2d'), pctx = spark.getContext('2d');
+  if (!sctx || !pctx) { toggle.hidden = true; return; }
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  let paused = false;
+  try {paused = localStorage.getItem('phi-starlight-paused') === '1'} catch {}
+  let visible = false, sw = 0, sh = 0, vw = 0, vh = 0, dpr = 1;
+  let timer = 0, raf = 0, last = 0, particles = [], meteors = [], stars = [];
+  const rnd = (seed) => () => { seed = (1664525 * seed + 1013904223) >>> 0; return seed / 4294967296; };
+  const canMove = () => !paused && !reduced.matches && !document.hidden;
+  const screen = (el, ctxt, w, h) => {
+    el.width = Math.max(1, Math.round(w*dpr)); el.height = Math.max(1, Math.round(h*dpr));
+    ctxt.setTransform(dpr,0,0,dpr,0,0);
+  };
+  const fourPoint = (ctx, x, y, radius, color, alpha) => {
+    ctx.save(); ctx.translate(x,y);ctx.globalAlpha=alpha;ctx.fillStyle=color;
+    ctx.beginPath();ctx.moveTo(0,-radius);ctx.quadraticCurveTo(radius*.13,-radius*.13,radius*.68,0);
+    ctx.quadraticCurveTo(radius*.13,radius*.13,0,radius);ctx.quadraticCurveTo(-radius*.13,radius*.13,-radius*.68,0);
+    ctx.quadraticCurveTo(-radius*.13,-radius*.13,0,-radius);ctx.fill();ctx.restore();
+  };
+  const drawSky = () => {
+    if (!sw || !sh) return;
+    sctx.clearRect(0,0,sw,sh);
+    sctx.fillStyle='#06070b'; sctx.fillRect(0,0,sw,sh);
+    // Draw a faint diffuse star band. It is decorative, not an astronomical chart.
+    const band=sctx.createRadialGradient(sw*.78,sh*.15,0,sw*.76,sh*.21,Math.max(sw,sh)*.62);
+    band.addColorStop(0,'#182231');band.addColorStop(.45,'#10151e');band.addColorStop(1,'#06070b00');
+    sctx.fillStyle=band;sctx.fillRect(0,0,sw,sh);
+    for (const st of stars) {
+      sctx.globalAlpha=st.a; sctx.fillStyle=st.color;
+      sctx.beginPath();sctx.arc(st.x,st.y,st.r,0,Math.PI*2);sctx.fill();
+      if(st.bright) fourPoint(sctx,st.x,st.y,st.r*3.5,st.color,st.a*.85);
+    }
+    sctx.globalAlpha=1;
+  };
+  function resize() {
+    dpr=Math.min(devicePixelRatio||1,2);vw=innerWidth;vh=innerHeight;screen(spark,pctx,vw,vh);
+    const rect=arrival.getBoundingClientRect();
+    if(rect.width>0&&rect.height>0){
+      sw=rect.width;sh=rect.height;screen(sky,sctx,sw,sh);
+      const random=rnd(891331),count=Math.min(850,Math.round(sw*sh/1350));
+      stars=Array.from({length:count},(_,i)=>{
+        const r=random(),bright=r>.986;
+        const x=random()*sw,y=random()*sh;
+        return {x,y,r:bright?1.4:r>.9?.92:.32+random()*.5,a:bright?.95:.18+random()*.57,color:i%9===0?'#f8d7a0':i%5===0?'#a4b6d6':'#e0e5ee',bright};
+      });
+      drawSky();
+    }
+  }
+  function syncUI(){
+    toggle.setAttribute('aria-pressed',String(paused||reduced.matches));
+    const off=paused||reduced.matches;
+    toggle.innerHTML='Motion <span aria-hidden="true">'+(off?'▶':'Ⅱ')+'</span>';
+    toggle.setAttribute('aria-label', reduced.matches?'Motion disabled by your device preference':off?'Resume starlight effects':'Pause starlight effects');
+    toggle.title=toggle.getAttribute('aria-label');
+    toggle.disabled=reduced.matches;
+  }
+  function stop(){
+    clearTimeout(timer);timer=0;cancelAnimationFrame(raf);raf=0;last=0;
+    particles=[];meteors=[];pctx.clearRect(0,0,vw,vh);
+  }
+  function schedule(){
+    clearTimeout(timer);timer=0;
+    if(!visible||!canMove()) return;
+    timer=setTimeout(()=>{
+      timer=0;if(!visible||!canMove())return;
+      const rect=arrival.getBoundingClientRect(),w=rect.width,h=rect.height;
+      // The meteor lives in one fixed screen coordinate system; no separate planet layers.
+      const x=rect.left+w*(.58+Math.random()*.36),y=Math.max(0,rect.top+h*(.025+Math.random()*.20));
+      const vx=-470-Math.random()*140,vy=205+Math.random()*90;
+      meteors.push({x,y,vx,vy,age:0,life:1.08});start();schedule();
+    },4800+Math.random()*5600);
+  }
+  function start(){if(!raf){last=0;raf=requestAnimationFrame(frame)}}
+  function frame(ts){
+    raf=0;if(!canMove()){stop();return;}
+    const dt=last?Math.min(.034,(ts-last)/1000):.016;last=ts;
+    pctx.clearRect(0,0,vw,vh);
+    const rect=arrival.getBoundingClientRect();
+    if(visible){
+      pctx.save();pctx.beginPath();pctx.rect(rect.x,rect.y,rect.width,rect.height);pctx.clip();
+      for(const m of meteors){
+        m.age+=dt;m.x+=m.vx*dt;m.y+=m.vy*dt;
+        const a=Math.sin(Math.PI*Math.min(1,m.age/m.life));
+        const len=Math.hypot(m.vx,m.vy),tx=m.x-m.vx/len*145,ty=m.y-m.vy/len*145;
+        let g=pctx.createLinearGradient(tx,ty,m.x,m.y);
+        g.addColorStop(0,'#e9d6a800');g.addColorStop(.68,'#e9d6a866');g.addColorStop(1,'#f5ebd4');
+        pctx.globalAlpha=a*.8;pctx.strokeStyle=g;pctx.lineWidth=1.2;
+        pctx.beginPath();pctx.moveTo(tx,ty);pctx.lineTo(m.x,m.y);pctx.stroke();
+        fourPoint(pctx,m.x,m.y,3.3,'#fff2d3',a);
+      }
+      pctx.restore();
+      meteors=meteors.filter(m=>m.age<m.life);
+    }else meteors=[];
+    for(const p of particles){
+      p.age+=dt;p.x+=p.vx*dt;p.y+=p.vy*dt;p.vy+=28*dt;
+      const opacity=Math.max(0,1-p.age/p.life);
+      fourPoint(pctx,p.x,p.y,p.r*(.5+.5*opacity),p.color,opacity*.88);
+    }
+    particles=particles.filter(p=>p.age<p.life);
+    pctx.globalAlpha=1;
+    if(particles.length||meteors.length)raf=requestAnimationFrame(frame);else last=0;
+  }
+  const burst=(e)=>{
+    if(!canMove()||e.detail===0||e.button!==0||e.target.closest('input,textarea,select,[contenteditable]'))return;
+    const onPaper=e.target.closest('.article-paper,.learn-detail-shell,.institute-detail-shell');
+    for(let i=0;i<10;i++){
+      let a=Math.random()*Math.PI*2,s=32+Math.random()*114;
+      particles.push({x:e.clientX,y:e.clientY,vx:Math.cos(a)*s,vy:Math.sin(a)*s,age:0,life:.43+Math.random()*.24,r:2.2+Math.random()*2.8,color:onPaper?'#9b7531':i%3===0?'#b1c9ed':'#f3d4a0'});
+    }
+    particles=particles.slice(-65);start();
+  };
+  toggle.addEventListener('click',()=>{paused=!paused;try{localStorage.setItem('phi-starlight-paused',paused?'1':'0')}catch{}stop();syncUI();schedule()});
+  document.addEventListener('click',burst,{capture:true,passive:true});
+  document.addEventListener('visibilitychange',()=>{stop();schedule()});
+  reduced.addEventListener('change',()=>{stop();syncUI();schedule()});
+  window.addEventListener('resize',resize,{passive:true});
+  if('ResizeObserver' in window)new ResizeObserver(resize).observe(arrival);
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;if(visible){resize();schedule()}else{clearTimeout(timer);timer=0;meteors=[]}}, {threshold:.15}).observe(arrival);
+  }else{visible=true;schedule()}
+  resize();syncUI();
+})();
+
+</script></body></html>
