@@ -1,14 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://ahmadmaazali-phi.github.io/AMAPhi/</loc></url>
-<url><loc>https://ahmadmaazali-phi.github.io/AMAPhi/fields/before-adam.html</loc></url>
-<url><loc>https://ahmadmaazali-phi.github.io/AMAPhi/fields/stem.html</loc></url>
-<url><loc>https://ahmadmaazali-phi.github.io/AMAPhi/fields/astronomy.html</loc></url>
-<url><loc>https://ahmadmaazali-phi.github.io/AMAPhi/fields/world.html</loc></url>
-<url><loc>https://ahmadmaazali-phi.github.io/AMAPhi/fields/religion.html</loc></url>
-<url><loc>https://ahmadmaazali-phi.github.io/AMAPhi/fields/theology.html</loc></url>
-<url><loc>https://ahmadmaazali-phi.github.io/AMAPhi/fields/stories.html</loc></url>
-<url><loc>https://ahmadmaazali-phi.github.io/AMAPhi/fields/messengers.html</loc></url>
-<url><loc>https://ahmadmaazali-phi.github.io/AMAPhi/fields/philosophy.html</loc></url>
-<url><loc>https://ahmadmaazali-phi.github.io/AMAPhi/fields/poetry.html</loc></url>
-<url><loc>https://ahmadmaazali-phi.github.io/AMAPhi/fields/rekhta.html</loc></url>
-<url><loc>https://ahmadmaazali-phi.github.io/AMAPhi/fields/punjabi.html</loc></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://ahmadmaazali-phi.github.io/AMAPhi/</loc></url>
+<url><loc>https://ahmadmaazali-phi.github.io/AMAPhi/library/</loc></url>
+<url><loc>https://ahmadmaazali-phi.github.io/AMAPhi/library/fields/astronomy.html</loc></url>
+<url><loc>https://ahmadmaazali-phi.github.io/AMAPhi/library/fields/before-adam.html</loc></url>
+<url><loc>https://ahmadmaazali-phi.github.io/AMAPhi/library/fields/messengers.html</loc></url>
+<url><loc>https://ahmadmaazali-phi.github.io/AMAPhi/library/fields/philosophy.html</loc></url>
+<url><loc>https://ahmadmaazali-phi.github.io/AMAPhi/library/fields/poetry.html</loc></url>
+<url><loc>https://ahmadmaazali-phi.github.io/AMAPhi/library/fields/punjabi.html</loc></url>
+<url><loc>https://ahmadmaazali-phi.github.io/AMAPhi/library/fields/rekhta.html</loc></url>
+<url><loc>https://ahmadmaazali-phi.github.io/AMAPhi/library/fields/religion.html</loc></url>
+<url><loc>https://ahmadmaazali-phi.github.io/AMAPhi/library/fields/stem.html</loc></url>
+<url><loc>https://ahmadmaazali-phi.github.io/AMAPhi/library/fields/stories.html</loc></url>
+<url><loc>https://ahmadmaazali-phi.github.io/AMAPhi/library/fields/theology.html</loc></url>
+<url><loc>https://ahmadmaazali-phi.github.io/AMAPhi/library/fields/world.html</loc></url>
+</urlset>
