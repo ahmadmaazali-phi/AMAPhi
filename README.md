@@ -1,15 +1,16 @@
-# PolyHistors Institute — Editorial Atlas
-Static GitHub Pages site, retaining the original 12 fields and existing URLs. Main interactive shell uses hash routes; each field also has an independently addressable, crawlable HTML page in fields/ with title, description, social image and canonical URL. sitemap.xml lists the 12 field pages.
+# PolyHistors Institute — Knowledge Observatory
 
-## 22 December 2026 release
-- Removed decorative orrery, particle canvas, ticker, forced overlays and rotating title graphics. No continuously running background motion.
-- New warm-paper, black ink, cobalt and oxide editorial design; responsive images, linked image credits and original founder portrait.
-- New active learning: pendulum simulator (small-angle ideal model), ideal resistor calculator, logarithmic distance explorer, prediction with explanatory feedback. Motion only on explicit play, stops when hidden.
-- Journal edition with two original short learning notes, not a simulated news feed. Guided reading pathways, full-text search, local passage retrieval Ask Phi, reading history, bookmarks and notes.
-- Evidence-status labels on existing articles; corrections to astronomy, religious demographic statistic, prophetic chronology framing and ghazal description. Selected linked sources; no claim of independent full review.
-- Academy enquiry links retained; no guarantee of response, prices, places or programme dates. Confirmation of operational details and safeguarding policy still required.
-- WebP assets with responsive source sets; original embedded photographs extracted. Shared legacy CSS replaces repeated inline CSS. Maps are approximate, star charts introductory and not observing tools.
-- Stable existing field hashes retained for bookmarks. Site is static; no server accounts, live ephemeris or moderated discussion. My Atlas stored locally; Ask Phi searches existing text, not a generative service.
-- This is an evolving editorial release, not a peer-reviewed reference work. Further article-by-article fact-checking, source and permissions clearance, real publication cadence, learner testing, and actual device testing on iOS Safari are still outstanding.
+This static GitHub Pages release uses the latest approved Observatory design. Root index.html is the interactive circular navigation; library/index.html is the research and reading interface; library/fields/ contains twelve standalone articles. Existing root hash URLs and fields/ article paths are forwarded to the new library while preserving parameters and fragments.
 
-Development server: python -m http.server 8080
+## 29 December 2026 release
+
+- Interactive concentric rings, accessible selectors and keyboard controls, return-to-Observatory links, motion controls, and full navigation.
+- Responsive editorial library and experiments, scale visualisations, searchable 25-prophet biographies with primary and comparative references, historical contexts and practical reflections.
+- Targeted corrections to religious references and legacy readability regressions identified in the editorial QA.
+- Existing visual sources and credits retained; genuine versus illustrative images labelled where provided.
+
+Accounts, contributions, donation collection and public analytics are not connected. Reading data and drafts remain local to the browser. The Academy's existing enquiry links remain available; this release does not add booking/payment processing. All remaining factual, historical, theological, literary and accessibility review items are outstanding, as documented in the editorial audit. Ask Phi is local passage retrieval, not an independently verified scholarly service.
+
+The earlier release and previous article versions are preserved in Git history. The root-level legacy assets and worker documentation remain for backward compatibility. No private preview project metadata is deployed to the public repository.
+
+Local test: python -m http.server 8080 (serve the repository root).
