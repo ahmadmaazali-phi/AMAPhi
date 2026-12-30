@@ -104,3 +104,5 @@ html{background:var(--bg)}#cosmic-bg{background:linear-gradient(90deg,#272b35e8 
 #search-dialog,#phi-assistant{background:#30343f;color:var(--ink);border-color:#8993a5}.phi-assistant-head,.phi-assistant-form{background:#292d38}.phi-assistant-head strong,.phi-source-link,.phi-message-label{color:#ffb2a3}.phi-assistant-form input,.phi-suggestions button{background:#272b35;color:var(--ink);border-color:#8791a2}.phi-source-link:hover,.phi-assistant-form button{background:#ff806c;color:#20232b}.phi-message-user{background:#404653}
 button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,svg [tabindex]:focus-visible{outline:2px solid #ffb2a3}
 @media(prefers-reduced-motion:reduce){.detail.selection-changed,.panel-animate{animation:none!important}}
+/* Selected labels must retain dark ink for hover, focus and press. */
+.sector.outer.is-selected:hover text,.sector.middle.is-selected:hover text,.sector.inner.is-selected:hover text,.sector.outer.is-selected:focus-visible text,.sector.middle.is-selected:focus-visible text,.sector.inner.is-selected:focus-visible text{fill:#20232b!important}
