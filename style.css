@@ -106,3 +106,6 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
 @media(prefers-reduced-motion:reduce){.detail.selection-changed,.panel-animate{animation:none!important}}
 /* Selected labels must retain dark ink for hover, focus and press. */
 .sector.outer.is-selected:hover text,.sector.middle.is-selected:hover text,.sector.inner.is-selected:hover text,.sector.outer.is-selected:focus-visible text,.sector.middle.is-selected:focus-visible text,.sector.inner.is-selected:focus-visible text{fill:#20232b!important}
+
+@media(max-width:1380px) and (min-width:601px){.header{flex-wrap:wrap}.top-nav{order:3;flex:1 0 100%;margin:0!important;justify-content:center;gap:clamp(14px,3vw,36px);border-top:1px solid #aeb4c738;padding-top:4px}.tools{margin-left:auto}}
+@media(max-width:600px){.top-nav{grid-template-columns:repeat(4,minmax(0,1fr))}.top-nav .chronicles-nav{grid-column:span 2}.top-nav a{font-size:13px;min-height:44px}}
