@@ -1,4 +1,7 @@
+
 'use strict';
+if(document.getElementById('v-nav-links')){const a=document.createElement('a');a.className='chronicles-nav';a.href='index.html#chronicles';a.textContent='Φ × Chronicles';document.getElementById('v-nav-links').append(a)}
+
 const menu=document.getElementById('menu-toggle'),nav=document.getElementById('v-nav-links');
 menu?.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open))});
 document.querySelectorAll('.v-map').forEach(map=>{const data=JSON.parse(map.dataset.map),info=map.querySelector('.v-map-detail');const select=idx=>{const [name,lat,lon,date,cat,desc]=data[idx];info.replaceChildren();for(const [tag,str] of [['strong',name+' · '+date],['p',desc],['small',cat+' · '+Math.abs(lat).toFixed(2)+(lat>=0?'° N':'° S')+', '+Math.abs(lon).toFixed(2)+(lon>=0?'° E':'° W')]]){const n=document.createElement(tag);n.textContent=str;info.append(n)}map.querySelectorAll('[data-map-index]').forEach(el=>el.setAttribute('aria-pressed',String(+el.dataset.mapIndex===idx)))};
